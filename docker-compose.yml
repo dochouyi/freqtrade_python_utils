@@ -7,8 +7,8 @@ services:
       - "./:/workspace"
       - "/etc/timezone:/etc/timezone:ro"
     entrypoint: [ "python" ]
-    command: /workspace/extract_pair_info.py
-
+#    command: /workspace/extract_pair_limit_info.py
+    command: /workspace/get_all_market.py
 
 
 
