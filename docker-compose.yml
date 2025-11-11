@@ -1,0 +1,19 @@
+services:
+  freqtrade_dev:
+    image: freqtrade_python_dev
+    container_name: freqtrade_dev
+    network_mode: host
+    volumes:
+      - "./:/workspace"
+      - "/etc/timezone:/etc/timezone:ro"
+    entrypoint: [ "python" ]
+    command: /workspace/extract_pair_info.py
+
+
+
+
+
+
+  #  docker compose up
+  #  docker compose up -d
+  #  docker compose down

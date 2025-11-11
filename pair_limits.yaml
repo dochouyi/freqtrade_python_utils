@@ -1,0 +1,231 @@
+AAVE/USDT:USDT:
+  limits:
+    amount_min: 0.1
+    cost_min: 5.0
+  precision:
+    amount: 0.1
+    price: 0.01
+ADA/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 0.0001
+APT/USDT:USDT:
+  limits:
+    amount_min: 0.1
+    cost_min: 5.0
+  precision:
+    amount: 0.1
+    price: 0.0001
+ASTER/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 0.0001
+AVAX/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 0.001
+BCH/USDT:USDT:
+  limits:
+    amount_min: 0.001
+    cost_min: 20.0
+  precision:
+    amount: 0.001
+    price: 0.01
+BNB/USDT:USDT:
+  limits:
+    amount_min: 0.01
+    cost_min: 5.0
+  precision:
+    amount: 0.01
+    price: 0.01
+BTC/USDT:USDT:
+  limits:
+    amount_min: 0.001
+    cost_min: 100.0
+  precision:
+    amount: 0.001
+    price: 0.1
+DOGE/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 1.0e-05
+DOT/USDT:USDT:
+  limits:
+    amount_min: 0.1
+    cost_min: 5.0
+  precision:
+    amount: 0.1
+    price: 0.001
+ENA/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 0.0001
+ETC/USDT:USDT:
+  limits:
+    amount_min: 0.01
+    cost_min: 20.0
+  precision:
+    amount: 0.01
+    price: 0.001
+ETH/USDT:USDT:
+  limits:
+    amount_min: 0.001
+    cost_min: 20.0
+  precision:
+    amount: 0.001
+    price: 0.01
+HBAR/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 1.0e-05
+HYPE/USDT:USDT:
+  limits:
+    amount_min: 0.01
+    cost_min: 5.0
+  precision:
+    amount: 0.01
+    price: 0.001
+IP/USDT:USDT:
+  limits:
+    amount_min: 0.1
+    cost_min: 5.0
+  precision:
+    amount: 0.1
+    price: 0.001
+LINK/USDT:USDT:
+  limits:
+    amount_min: 0.01
+    cost_min: 20.0
+  precision:
+    amount: 0.01
+    price: 0.001
+LTC/USDT:USDT:
+  limits:
+    amount_min: 0.001
+    cost_min: 20.0
+  precision:
+    amount: 0.001
+    price: 0.01
+NEAR/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 0.001
+ONDO/USDT:USDT:
+  limits:
+    amount_min: 0.1
+    cost_min: 5.0
+  precision:
+    amount: 0.1
+    price: 0.0001
+POL/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 1.0e-05
+SOL/USDT:USDT:
+  limits:
+    amount_min: 0.01
+    cost_min: 5.0
+  precision:
+    amount: 0.01
+    price: 0.01
+SUI/USDT:USDT:
+  limits:
+    amount_min: 0.1
+    cost_min: 5.0
+  precision:
+    amount: 0.1
+    price: 0.0001
+TAO/USDT:USDT:
+  limits:
+    amount_min: 0.001
+    cost_min: 5.0
+  precision:
+    amount: 0.001
+    price: 0.01
+TON/USDT:USDT:
+  limits:
+    amount_min: 0.1
+    cost_min: 5.0
+  precision:
+    amount: 0.1
+    price: 0.0001
+TRX/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 1.0e-05
+UNI/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 0.001
+WLD/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 0.0001
+WLFI/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 0.0001
+XLM/USDT:USDT:
+  limits:
+    amount_min: 1.0
+    cost_min: 5.0
+  precision:
+    amount: 1.0
+    price: 1.0e-05
+XMR/USDT:USDT:
+  limits:
+    amount_min: 0.001
+    cost_min: 5.0
+  precision:
+    amount: 0.001
+    price: 0.01
+XRP/USDT:USDT:
+  limits:
+    amount_min: 0.1
+    cost_min: 5.0
+  precision:
+    amount: 0.1
+    price: 0.0001
+ZEC/USDT:USDT:
+  limits:
+    amount_min: 0.001
+    cost_min: 5.0
+  precision:
+    amount: 0.001
+    price: 0.01
